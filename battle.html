@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Воєводи — бій</title>  <script type="module" crossorigin src="./assets/battle-DPMNeJfY.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/ui-BUVLvhy-.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-CE04a1kF.js">
+  <link rel="modulepreload" crossorigin href="./assets/cutout-1lR9qBaj.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-DGlB68BF.js">
+  <link rel="modulepreload" crossorigin href="./assets/vershnyk-C7fPC0WZ.js">
+  <link rel="stylesheet" crossorigin href="./assets/ui-BHkNalYZ.css">
+</head><body>
+<canvas id="v"></canvas><div id="tags"></div>
+<div id="hud">
+<section id="card"><div class="pic"><i></i></div><div class="txt plank"><b></b><span class="life"><i></i></span><p></p></div></section>
+<section id="turn" class="cloth"><b id="who"></b><div id="q"></div></section>
+<section id="map"><canvas id="mm" width="380" height="324"></canvas></section>
+<nav id="sys"><button id="fast" class="round" aria-label="Швидше" data-tip="Швидше (F)"><i style="--i:var(--lapot)"></i></button><button id="snd" class="round on" aria-label="Звук" data-tip="Звук (M)"><i style="--i:var(--dzvin)"></i></button><button id="menu" class="round" aria-label="Меню" data-tip="Меню (Esc)"><i class="lines"></i></button></nav>
+<section id="hero"><div class="face"></div><div id="will"></div></section>
+<div id="orders" class="btns">
+<button class="tok" data-o="charge" aria-label="До бою!" data-tip="До бою! Загін б’є на 30% сильніше до кінця раунду."><i style="--i:var(--rig)"></i><span>До бою!</span><kbd>1</kbd><em></em></button>
+<button class="tok" data-o="hold" aria-label="Тримати стрій!" data-tip="Тримати стрій! Загін дістає на 40% менше шкоди до кінця раунду."><i style="--i:var(--shchity)"></i><span>Стрій!</span><kbd>2</kbd><em></em></button>
+<button class="tok" data-o="fire" aria-label="Вогняний горщик" data-tip="Вогняний горщик: 60 шкоди ворожому загону."><i style="--i:var(--gorshok)"></i><span>Горщик</span><kbd>3</kbd><em></em></button></div>
+<div id="acts" class="btns">
+<button class="tok" data-c="wait" aria-label="Чекати" data-tip="Чекати: походити пізніше в цьому раунді."><i style="--i:var(--godynnyk)"></i><span>Чекати</span><kbd>W</kbd></button>
+<button class="tok" data-c="defend" aria-label="Оборона" data-tip="Оборона: +30% до захисту до наступного раунду."><i style="--i:var(--shchyt)"></i><span>Оборона</span><kbd>D</kbd></button></div></div>
+<div id="say" class="cloth"></div><div id="tip"></div>
+<div id="pause" class="veil"><div class="sheet cloth"></div></div>
+<div id="end" class="veil"><div class="sheet cloth"><h2></h2><div class="toll"></div><div class="col"><button id="again" class="item plank main">Ще бій</button><a class="item plank" href="./">У меню</a></div></div></div>
+<div id="load"><div></div><p>Гостримо коси…</p></div></body></html>

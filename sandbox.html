@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Воєводи: пісочниця, косар</title>
+<style>*{box-sizing:border-box}html,body{color:#1f2a33;background:#dfe9ea;height:100%;margin:0;font:15px/1.35 Iowan Old Style,Palatino,Georgia,serif;overflow:hidden}canvas#v{touch-action:none;width:100%;height:100%;display:block;position:fixed;inset:0}.box{background:#f7f5eeea;border:2.5px solid #1f2a33;border-radius:9px 14px 8px 13px;position:fixed;box-shadow:0 5px 16px #1f2a3338}#bar{flex-wrap:wrap;justify-content:center;gap:7px;width:max-content;max-width:calc(100vw - 20px);padding:9px;display:flex;bottom:16px;left:50%;transform:translate(-50%)}#where{gap:7px;padding:9px;display:flex;top:16px;right:16px}button{font:inherit;color:#1f2a33;cursor:pointer;background:#fff;border:2px solid #1f2a33;border-radius:7px 10px 6px 9px;min-height:38px;padding:6px 12px}button:hover{background:#dcebee}button:focus-visible{outline-offset:2px;outline:3px solid #2f7f95}button.on{color:#fff;background:#9c2a35}kbd{opacity:.65;margin-left:5px;font:12px ui-monospace,Menlo,monospace}#info{max-width:250px;padding:10px 14px;top:16px;left:16px}#info b{font-size:19px;display:block}#dir{color:#9c2a35}label{align-items:center;gap:8px;padding:0 6px;display:flex}input{accent-color:#9c2a35;width:92px}@media (width<=700px){kbd,#info{display:none}button{padding:5px 9px}#where{top:10px;left:10px;right:auto}}a{color:#9c2a35;font-weight:700}</style>  <script type="module" crossorigin src="./assets/sandbox-CSmpLysb.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/cutout-1lR9qBaj.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-CE04a1kF.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-DGlB68BF.js">
+</head><body>
+<canvas id="v"></canvas>
+<div id="info" class="box"><b>Косар</b>Дивиться: <span id="dir"></span><br>WASD або клік по землі: іти<br><a href="./battle.html">У бій →</a> · <a href="./">Меню</a></div>
+<div id="where" class="box"><button data-p="meadow">Луг<kbd>1</kbd></button><button data-p="steppe">Степь<kbd>2</kbd></button><button data-p="carpathians">Карпати<kbd>3</kbd></button></div>
+<div id="bar" class="box">
+<button data-a="attack">Удар<kbd>Пробіл</kbd></button><button data-a="hit">Поранений<kbd>H</kbd></button><button data-a="die">Загибель<kbd>K</kbd></button>
+<button data-t="ring">Усі 8 разом<kbd>8</kbd></button><button data-t="cam">Камера бою<kbd>C</kbd></button>
+<button data-r="-1" aria-label="Повернути камеру ліворуч">⟲<kbd>Q</kbd></button><button data-r="1" aria-label="Повернути камеру праворуч">⟳<kbd>E</kbd></button>
+<button id="snd" class="on">Звук<kbd>M</kbd></button>
+<label>Швидкість <input id="sp" type="range" min="0.1" max="1.5" step="0.05" value="1"></label></div></body></html>
